@@ -80,7 +80,7 @@ def by_ai(genrank, apps, prefer):
 
 
 def sources(g):
-    return (f'<div class="src"><p>AI 추천 출처 GenRank.com, {g["from"]}부터 4주 동안 모은 답변</p>' +
+    return (f'<div class="src"><p>AI 추천 출처 GenRank.com, 측정 주 {g["from"]}부터 {g["week"]}까지 네 번</p>' +
             "".join(f'<a href="{x["url"]}">{escape(x["question"])}</a>' for x in g["groups"].values()) + "</div>")
 
 
@@ -148,7 +148,7 @@ def main():
             p.update(report={"text": r["text"], "url": rep["base"] + r["page"]}, calls=bool(r.get("calls")))
         places.append(p)
     base = {"apps": [{k: a[k] for k in ("id", "name", "group", "store", "kr") if k in a} for a in cfg["apps"]],
-            "waiting": waiting, "geo": read("data/latlng.json"), "roamSource": cfg["roamSource"], "genrank": {"from": g["from"], "groups": g["groups"]}}
+            "waiting": waiting, "geo": read("data/latlng.json"), "roamSource": cfg["roamSource"], "genrank": {"from": g["from"], "week": g["week"], "groups": g["groups"]}}
     tpl = (H / "template.html").read_text(encoding="utf-8").replace("/*SPEC*/", css(spec)).replace("/*SCAN*/", (H / "scan.js").read_text(encoding="utf-8"))
     assert tpl.count("/*DATA*/null") == 1
     foot = (f'<section class="log"><p>날마다 현지 인터넷에서 앱 {len(names)}개의 대표 주소를 눌러 보고 적어요.</p>{sources(g)}</section>')

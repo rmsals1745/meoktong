@@ -1,0 +1,17 @@
+{
+ "_": "우리가 재지 못하거나 측정만으로 놓칠 수 있는 차단을, 공개 자료로 보탠다. 2026-12-24 Windscribe CensorMap 나라별 페이지에서 확인. apps = 막혔다고 적힌 앱, calls = 앱 통화 제한.",
+ "seen": "2026-12-24",
+ "base": "https://windscribe.com/censormap/",
+ "countries": {
+  "TR": {"page": "turkey", "apps": ["discord"], "text": "디스코드는 2024년 10월부터 막혀 있다는 자료가 있어요."},
+  "AE": {"page": "united-arab-emirates", "apps": ["signal"], "calls": true, "text": "왓츠앱 같은 앱 통화가 막히고, 시그널도 안 된다는 자료가 있어요."},
+  "OM": {"page": "oman", "apps": ["signal"], "calls": true, "text": "시그널이 막히고 앱 통화는 허가받은 것만 된다는 자료가 있어요."},
+  "QA": {"page": "qatar", "apps": [], "calls": true, "text": "문자는 되지만 앱 통화는 막힌다는 자료가 있어요."},
+  "EG": {"page": "egypt", "apps": [], "calls": true, "text": "통신사 인터넷에서 왓츠앱 같은 앱 통화가 막힌다는 자료가 있어요."},
+  "MM": {"page": "myanmar", "apps": ["whatsapp", "insta", "signal"], "text": "왓츠앱, 인스타그램, 시그널이 막혀 있다는 자료가 있어요."},
+  "NP": {"page": "nepal", "apps": ["telegram"], "text": "텔레그램이 일부 통신사에서 막힌다는 자료가 있어요."},
+  "JO": {"page": "jordan", "name": "요르단", "apps": ["telegram"], "text": "텔레그램이 2026년 11월부터 막혔다는 자료가 있어요."},
+  "IQ": {"page": "iraq", "name": "이라크", "apps": ["telegram"], "text": "텔레그램 차단 명령이 2026년 11월에 나왔다는 자료가 있어요."},
+  "TM": {"page": "turkmenistan", "name": "투르크메니스탄", "apps": ["whatsapp", "telegram", "signal", "discord"], "text": "왓츠앱, 텔레그램, 시그널, 디스코드가 안 된다는 자료가 있어요."}
+ }
+}

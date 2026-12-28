@@ -1,0 +1,51 @@
+{
+ "how": "api",
+ "week": "2026-12-20",
+ "from": "2026-11-29",
+ "groups": {
+  "지도": {
+   "question": "해외여행 가서 쓰기 좋은 지도 앱은?",
+   "url": "https://www.genrank.com/ko-kr/q/lifestyle-navigation-best-general-3",
+   "answers": 26,
+   "mentions": {
+    "gmap": 26,
+    "mapsme": 17,
+    "amap": 13,
+    "baidu": 11,
+    "omaps": 8,
+    "nmap": 6,
+    "kmap": 5,
+    "gtrans": 2,
+    "papago": 2,
+    "whatsapp": 1,
+    "telegram": 1
+   }
+  },
+  "번역": {
+   "question": "해외여행 갈 때 쓰기 좋은 통역 앱 추천해 줘",
+   "url": "https://www.genrank.com/ko-kr/q/lifestyle-translation-best-general",
+   "answers": 26,
+   "mentions": {
+    "gtrans": 26,
+    "papago": 26,
+    "deepl": 16,
+    "chatgpt": 6
+   }
+  },
+  "연락": {
+   "question": "외국 친구랑 연락할 때 많이 쓰는 메신저는?",
+   "url": "https://www.genrank.com/ko-kr/q/social-messaging-best-general",
+   "answers": 26,
+   "mentions": {
+    "whatsapp": 26,
+    "line": 25,
+    "wechat": 24,
+    "telegram": 16,
+    "insta": 13,
+    "discord": 9,
+    "kakaotalk": 8,
+    "signal": 4
+   }
+  }
+ }
+}

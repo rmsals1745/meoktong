@@ -1,0 +1,7 @@
+__pycache__/
+.env*
+dist/
+shots/
+draft/shots/
+video/audio/
+video/sound_out.json
